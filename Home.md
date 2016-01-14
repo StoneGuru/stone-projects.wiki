@@ -4,4 +4,4 @@ Here, you'll find few scripts and reflexion about what we can do, to improve pro
 
 ## Scripts List
 
-* Gmail Combinaison Adress : generate every combinaison you can use with a gmail adress, by using the dot tip.
+* [Gmail Combinaison Adress](https://github.com/StoneGuru/stone-projects/wiki/Gmail-Combinaison-Adress) : generate every combinaison you can use with a gmail adress, by using the dot tip.
